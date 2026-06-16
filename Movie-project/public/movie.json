@@ -1,0 +1,163 @@
+  [
+  {
+    "id": 1,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "rating": 8.4,
+    "genre": "Action",
+    "poster": "https://images.alphacoders.com/111/thumb-1920-1119553.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "year": 2014,
+    "rating": 8.7,
+    "genre": "Sci-Fi",
+    "poster": "https://xstreamcp-assets-msp.streamready.in/assets/HOTSTAR_DTH/MOVIE/68bebded02d0fd22daacf4d4/images/LANDSCAPE_169/1739274676060-h"
+  },
+  {
+    "id": 3,
+    "title": "Joker",
+    "year": 2019,
+    "rating": 8.2,
+    "genre": "Drama",
+    "poster": "https://pic4.iqiyipic.com/image/20250313/ed/a5/a_100608775_m_601_en_m1_1080_608.jpg"
+  },
+  {
+    "id": 4,
+    "title": "The Batman",
+    "year": 2022,
+    "rating": 8.0,
+    "genre": "Action",
+    "poster": "https://static.toiimg.com/thumb/msid-77665483,width-1070,height-580,imgsize-122151,resizemode-75,overlay-toi_sw,pt-32,y_pad-40/photo.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "rating": 8.5,
+    "genre": "Action",
+    "poster": "https://tse3.mm.bing.net/th/id/OIP.rl6prJFK3p3QicOCGErfTgHaEe?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 6,
+    "title": "Doctor Strange",
+    "year": 2016,
+    "rating": 7.8,
+    "genre": "Fantasy",
+    "poster": "https://tse1.mm.bing.net/th/id/OIP.4a994hz8bCsySq3L9kfSrgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 7,
+    "title": "Black Panther",
+    "year": 2018,
+    "rating": 7.9,
+    "genre": "Action",
+    "poster": "https://tse2.mm.bing.net/th/id/OIP.Jl_NO-KcYHGg_KieN_w8AAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 8,
+    "title": "Iron Man",
+    "year": 2008,
+    "rating": 7.9,
+    "genre": "Action",
+    "poster": "https://tse3.mm.bing.net/th/id/OIP.TPP1XR0VerQ4vxL4VMpacQHaD4?w=600&h=315&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 9,
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "rating": 8.1,
+    "genre": "Comedy",
+    "poster": "https://tse3.mm.bing.net/th/id/OIP.fmPawobb6eZVG567CRfu4AHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 10,
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "rating": 8.0,
+    "genre": "Adventure",
+    "poster": "https://tse1.mm.bing.net/th/id/OIP.W3Ze6H1aSRt9SSeyu_V1hAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 11,
+    "title": "Inception",
+    "year": 2010,
+    "rating": 8.8,
+    "genre": "Sci-Fi",
+    "poster": "https://tse4.mm.bing.net/th/id/OIP.jHA6fmUnU2rCgiyQR9d6yQHaEK?w=1280&h=720&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 12,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.0,
+    "genre": "Action",
+    "poster": "https://th.bing.com/th/id/R.ed004612072e24e06587a9587dc20dd6?rik=8LLe4zpvV0yiFA&riu=http%3a%2f%2ftapeciarnia.pl%2ftapety%2fnormalne%2f30496_joker_batman_dark_knight.jpg&ehk=udYf68tr4gVlgsaplj12VlTki4gmkxVctEw8xmO%2bXPI%3d&risl=&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 13,
+    "title": "Titanic",
+    "year": 1997,
+    "rating": 7.9,
+    "genre": "Romance",
+    "poster": "https://tse4.mm.bing.net/th/id/OIP.SKEh5-5Yieq2Xj20h6fmhAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 14,
+    "title": "Avatar",
+    "year": 2009,
+    "rating": 7.8,
+    "genre": "Sci-Fi",
+    "poster": "https://tse3.mm.bing.net/th/id/OIP.ggNDXajfe33xYUyP7glonAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 15,
+    "title": "John Wick",
+    "year": 2014,
+    "rating": 7.7,
+    "genre": "Action",
+    "poster": "https://th.bing.com/th/id/R.d20343ed9ebf8655a110da40d614b52f?rik=AHW0bbudRLXHBA&riu=http%3a%2f%2fstraightfromamovie.com%2fwp-content%2fuploads%2f2015%2f02%2fjohn-wick.jpg&ehk=mPkX%2fhEahPjrgXywp%2fcuDw7TFAhlaRt019Xk0qfJDVY%3d&risl=&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 16,
+    "title": "Fast X",
+    "year": 2023,
+    "rating": 6.5,
+    "genre": "Action",
+    "poster": "https://tse2.mm.bing.net/th/id/OIP.CsbGlR7ebRUAS_TybQpcUwHaEK?w=1280&h=720&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 17,
+    "title": "Oppenheimer",
+    "year": 2023,
+    "rating": 8.6,
+    "genre": "Biography",
+    "poster": "https://tse1.mm.bing.net/th/id/OIP.W9U2TMuzt-Cf7HFeNFvOtAHaEK?w=1920&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 18,
+    "title": "Barbie",
+    "year": 2023,
+    "rating": 7.2,
+    "genre": "Comedy",
+    "poster": "https://tse1.mm.bing.net/th/id/OIP.W1Oz5unt7eZ3tDUzPABsUAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 19,
+    "title": "Mission Impossible",
+    "year": 2023,
+    "rating": 8.1,
+    "genre": "Action",
+    "poster": "https://tse2.mm.bing.net/th/id/OIP.dt92Qoh2pV_N8xHE1m5AFAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 20,
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "rating": 8.3,
+    "genre": "Action",
+    "poster": "https://tse3.mm.bing.net/th/id/OIP.MUdghXIHXGzHtY72yKpqRQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+  }
+]
+

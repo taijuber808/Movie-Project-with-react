@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Avatar 3",
+    "year": 2026,
+    "rating": 0,
+    "genre": "Sci-Fi",
+    "poster": "https://i.ytimg.com/vi/5RpKu1rS684/maxresdefault.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Spider-Man 4",
+    "year": 2026,
+    "rating": 0,
+    "genre": "Action",
+    "poster": "https://i.ytimg.com/vi/LsUlqLUy4Ds/maxresdefault.jpg"
+  },
+  {
+    "id": 3,
+    "title": "The Batman Part II",
+    "year": 2027,
+    "rating": 0,
+    "genre": "Action",
+    "poster": "https://static.wikia.nocookie.net/03d77593-b8a3-4246-bd0f-5120f299b453/scale-to-width/755"
+  },
+  {
+    "id": 4,
+    "title": "Avengers: Secret Wars",
+    "year": 2027,
+    "rating": 0,
+    "genre": "Superhero",
+    "poster": "https://images.thedirect.com/media/article_full/avengers-secret-wars-x-men.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Frozen 3",
+    "year": 2026,
+    "rating": 0,
+    "genre": "Animation",
+    "poster": "https://picsum.photos/300/450?random=205"
+  },
+  {
+    "id": 6,
+    "title": "Toy Story 5",
+    "year": 2026,
+    "rating": 0,
+    "genre": "Animation",
+    "poster": "https://www.ecodelcinema.com/wp-content/uploads/2023/06/toy-story-5-1024x576.jpeg"
+  },
+  {
+    "id": 7,
+    "title": "Shrek 5",
+    "year": 2026,
+    "rating": 0,
+    "genre": "Comedy",
+    "poster": "https://picsum.photos/300/450?random=207"
+  },
+  {
+    "id": 8,
+    "title": "Fast & Furious 11",
+    "year": 2026,
+    "rating": 0,
+    "genre": "Action",
+    "poster": "https://picsum.photos/300/450?random=208"
+  },
+  {
+    "id": 9,
+    "title": "John Wick 5",
+    "year": 2027,
+    "rating": 0,
+    "genre": "Action",
+    "poster": "https://picsum.photos/300/450?random=209"
+  },
+  {
+    "id": 10,
+    "title": "Deadpool 4",
+    "year": 2027,
+    "rating": 0,
+    "genre": "Action",
+    "poster": "https://picsum.photos/300/450?random=210"
+  }
+]
