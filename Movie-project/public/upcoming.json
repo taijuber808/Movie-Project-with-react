@@ -37,7 +37,7 @@
     "year": 2026,
     "rating": 0,
     "genre": "Animation",
-    "poster": "https://picsum.photos/300/450?random=205"
+    "poster": "https://tse1.mm.bing.net/th/id/OIP.PcVAxN1CIkJWW3i-mIYuCwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
   },
   {
     "id": 6,
@@ -53,7 +53,7 @@
     "year": 2026,
     "rating": 0,
     "genre": "Comedy",
-    "poster": "https://picsum.photos/300/450?random=207"
+    "poster": "https://tse2.mm.bing.net/th/id/OIP.xdhR0l2cRRkxWcVj5ZIUtgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "year": 2026,
     "rating": 0,
     "genre": "Action",
-    "poster": "https://picsum.photos/300/450?random=208"
+    "poster": "https://th.bing.com/th/id/OIP.DJPDoegpzg_0mtX7MEccHgHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "year": 2027,
     "rating": 0,
     "genre": "Action",
-    "poster": "https://picsum.photos/300/450?random=209"
+    "poster": "https://tse2.mm.bing.net/th/id/OIP.RDdIiYo0zBgbGrTNcUkx5AHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3"
   },
   {
     "id": 10,
@@ -77,6 +77,24 @@
     "year": 2027,
     "rating": 0,
     "genre": "Action",
-    "poster": "https://picsum.photos/300/450?random=210"
-  }
+    "poster": "https://i.ytimg.com/vi/KhI6L9qW1fo/maxresdefault.jpg"
+  },
+  {
+  "id": 11,
+  "title": "Mission Impossible 9",
+  "year": 2027,
+  "rating": 8.6,
+  "genre": "Action",
+  "poster": "https://i.ytimg.com/vi/52HiYO-wo4I/maxresdefault.jpg"
+},
+{
+  "id": 12,
+  "title": "Thor 5",
+  "year": 2027,
+  "rating": 8.2,
+  "genre": "Action",
+  "poster": "https://tse3.mm.bing.net/th/id/OIP.wd5SdJ1gkL3S8mRVaDrw3QHaEK?w=1122&h=631&rs=1&pid=ImgDetMain&o=7&rm=3"
+}
+
+
 ]

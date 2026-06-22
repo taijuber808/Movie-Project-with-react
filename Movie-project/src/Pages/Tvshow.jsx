@@ -8,6 +8,7 @@ const [tvShows, setTvShows] = useState([]);
       .then((res) => res.json())
       .then((data) => setTvShows(data));
   }, []);
+  
 
 
   return (
@@ -23,7 +24,13 @@ const [tvShows, setTvShows] = useState([]);
                   alt={Show.title}
                   className="card-img-top"
                 />
+                 <div className="card-body">
+                <h5>{Show.title}</h5>
+                <p>⭐ {Show.rating}</p>
+                <p>{Show.year}</p>
               </div>
+              </div>
+               
             </div>
           ))}
         </div>

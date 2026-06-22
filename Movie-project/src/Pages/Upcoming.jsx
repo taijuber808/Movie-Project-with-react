@@ -11,9 +11,7 @@ function Upcoming() {
 
   return (
     <div className="container" style={{ marginTop: "78px" }}>
-      <h2 className="text-warning mb-4">
-        🎬 Upcoming Movies
-      </h2>
+      
 
       <div className="row">
         {upcomingMovies.map((movie) => (

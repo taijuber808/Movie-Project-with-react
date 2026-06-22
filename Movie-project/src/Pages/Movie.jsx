@@ -8,6 +8,7 @@ function Movies() {
       .then((res) => res.json())
       .then((data) => setMovies(data));
   }, []);
+  
 
   return (
     <div className="container" style={{marginTop:"78px"}}>
@@ -16,6 +17,7 @@ function Movies() {
         {movies.map((movie) => (
           <div key={movie.id} className="col-md-3 mb-4">
             <div className="card h-100 shadow">
+              
               <img
                 src={movie.poster}
                 alt={movie.title}
